@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>DOPE — Fume y no se preocupe</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="DOPE Inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <rect x="2" y="2" width="28" height="28" rx="8" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="2"/>
+            <path d="M16 8c3.5 2.5 5 5.6 5 8.5a5 5 0 1 1-10 0c0-2.9 1.5-6 5-8.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M16 14v7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">DOPE</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Abrir menú de navegación">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="17" x2="20" y2="17"/>
+        </svg>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Navegación principal">
+        <a href="#materiales">Materiales</a>
+        <a href="#fabricacion">Fabricación</a>
+        <a href="#venta">Venta</a>
+        <a href="#costes">Costes</a>
+      </nav>
+
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Cambiar tema de color" title="Tema: Automático">
+        <span class="theme-icon" aria-hidden="true"></span>
+        <span class="theme-label">Auto</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- PORTADA (HERO) -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Proyecto Eco-Tecnológico · Economía Circular</span>
+          <h1>DOPE</h1>
+          <p class="slogan">Fume y no se preocupe</p>
+          <p class="hero-desc">
+            Un modelo de vaper sano basado en la recogida urbana, el reciclaje de carcasas y baterías reutilizables, y un proceso de fabricación controlado de principio a fin.
+          </p>
+
+          <div class="founders-card" aria-label="Fundadores del proyecto">
+            <div class="founders-header">
+              <h2>Fundadores</h2>
+              <span class="class-badge">Clase: 3ºD</span>
+            </div>
+            <ul class="founders-list">
+              <li>Ángel Suárez Partida</li>
+              <li>Marco Muñiz Garcia</li>
+              <li>Dante Corte Araja</li>
+              <li>Itzan Díaz Canteli</li>
+              <li>Pablo Neymar</li>
+            </ul>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#materiales" class="btn btn-primary">Explorar el proyecto</a>
+            <a href="#costes" class="btn btn-secondary">Ver costes y producción</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-figure">
+            <img src="assets/DOPE%20imagen.png" alt="Presentación visual del producto DOPE Sano" loading="eager">
+            <figcaption>
+              <span class="status-dot" aria-hidden="true"></span>
+              Sistema sostenible · 1.500 vapers/mes
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- APARTADO 1: OBTENCIÓN DE MATERIALES -->
+    <section id="materiales" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Apartado 01</span>
+          <h2>Obtención de materiales</h2>
+          <p>Combinamos puntos de recogida inteligente en la ciudad con proveedores auxiliares y hardware importado para optimizar costes y reducir residuos.</p>
+        </div>
+
+        <div class="tabs-wrapper" data-tabs>
+          <div class="tablist" role="tablist" aria-label="Subapartados de obtención de materiales">
+            <button class="tab-btn" role="tab" aria-selected="true" aria-controls="mat-1" id="tab-mat-1">
+              1.1 Máquinas urbanas
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="mat-2" id="tab-mat-2">
+              1.2 Reciclaje de piezas
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="mat-3" id="tab-mat-3">
+              1.3 Líquido y hardware
+            </button>
+          </div>
+
+          <div class="tab-panels">
+            <article class="tab-panel" role="tabpanel" id="mat-1" aria-labelledby="tab-mat-1">
+              <div class="panel-grid">
+                <div class="panel-text">
+                  <span class="sub-badge">Subapartado 1.1</span>
+                  <h3>Máquinas de reciclaje por la ciudad</h3>
+                  <p>
+                    Colocamos por toda la ciudad máquinas similares a las expendedoras de refrescos, pero diseñadas para recoger vapers usados.
+                  </p>
+                  <ul class="detail-list">
+                    <li>Los usuarios introducen sus dispositivos usados en la máquina.</li>
+                    <li>A cambio, el sistema entrega una recompensa inmediata, esta siendo 1€.</li>
+                    <li>Fomenta la devolución responsable y evita que las baterías acaben en la basura común.</li>
+                  </ul>
+                </div>
+                <div class="panel-stat-box">
+                  <div class="stat-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="5" y="2" width="14" height="20" rx="2"/>
+                      <path d="M9 6h6"/>
+                      <path d="M9 10h6v5H9z"/>
+                      <path d="M12 18h.01"/>
+                    </svg>
+                  </div>
+                  <p class="stat-title">Puntos de recogida urbana</p>
+                  <p class="stat-desc">Incentivo directo al ciudadano para garantizar un flujo constante de materia prima.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="tab-panel" role="tabpanel" id="mat-2" aria-labelledby="tab-mat-2" hidden>
+              <div class="panel-grid">
+                <div class="panel-text">
+                  <span class="sub-badge">Subapartado 1.2</span>
+                  <h3>Desmontaje y recuperación</h3>
+                  <p>
+                    Una vez recogidos los vapers de las máquinas urbanas, los desmontamos cuidadosamente para aprovechar cada componente útil.
+                  </p>
+                  <ul class="detail-list">
+                    <li><strong>Carcasa:</strong> se recupera y recicla como base estructural.</li>
+                    <li><strong>Batería:</strong> si se encuentra en estado óptimo tras la revisión técnica, también se recicla y reutiliza.</li>
+                  </ul>
+                </div>
+                <div class="panel-stat-box">
+                  <div class="stat-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5"/>
+                      <path d="M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.784 1.784 0 0 0 0-1.775l-1.226-2.12"/>
+                      <path d="m14 16-3 3 3 3"/>
+                      <path d="M8.293 13.596 7.196 9.5 3.1 10.598"/>
+                      <path d="m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.784 1.784 0 0 1 1.546.888l3.943 6.843"/>
+                      <path d="m13.378 9.633 4.096 1.098 1.097-4.096"/>
+                    </svg>
+                  </div>
+                  <p class="stat-title">Doble aprovechamiento</p>
+                  <p class="stat-desc">Carcasas recicladas y baterías verificadas en estado óptimo.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="tab-panel" role="tabpanel" id="mat-3" aria-labelledby="tab-mat-3" hidden>
+              <div class="panel-grid">
+                <div class="panel-text">
+                  <span class="sub-badge">Subapartado 1.3</span>
+                  <h3>Suministro auxiliar e importación</h3>
+                  <p>
+                    Para completar el dispositivo sin encarecer el producto final ni necesitar fábricas propias de electrónica compleja:
+                  </p>
+                  <ul class="detail-list">
+                    <li><strong>Líquido interior:</strong> se compra a empresas auxiliares a un precio económico, lo que repercute directamente en un precio final accesible para el consumidor.</li>
+                    <li><strong>Resto del hardware:</strong> se importa directamente, ya que no disponemos de fábricas propias para esta función.</li>
+                  </ul>
+                </div>
+                <div class="panel-stat-box">
+                  <div class="stat-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"/>
+                      <path d="M2 12h20"/>
+                      <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                    </svg>
+                  </div>
+                  <p class="stat-title">Cadena eficiente</p>
+                  <p class="stat-desc">Equilibrio entre proveedores económicos de líquido y hardware importado.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APARTADO 2: PROCESO DE FABRICACIÓN -->
+    <section id="fabricacion" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Apartado 02</span>
+          <h2>Proceso de fabricación</h2>
+          <p>Cada lote recolectado atraviesa tres salas especializadas para garantizar seguridad química, separación limpia y ensamblaje final.</p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card">
+            <div class="process-step">Fase 01</div>
+            <h3>Centro de reciclaje especializado</h3>
+            <p>
+              Tras recolectar los vapers usados, se trasladan a un centro especializado para tratar baterías y sustancias tóxicas, extraer las baterías, comprobar si son reutilizables y gestionar el vapor residual.
+            </p>
+            <details class="sub-accordion">
+              <summary>Subapartado 2.1 · Detalles técnicos</summary>
+              <ul>
+                <li>Tratamiento seguro de sustancias tóxicas y residuos de vapor.</li>
+                <li>Extracción individual de baterías y test de reutilización.</li>
+              </ul>
+            </details>
+          </article>
+
+          <article class="process-card">
+            <div class="process-step">Fase 02</div>
+            <h3>Limpieza y separación de materiales</h3>
+            <p>
+              Una vez revisados y limpiados de sustancias químicas, la carcasa y el resto del dispositivo pasan a una segunda sala donde se trabaja con el material resultante y se separa lo aprovechable de lo no reciclable.
+            </p>
+            <details class="sub-accordion">
+              <summary>Subapartado 2.2 · Control de calidad</summary>
+              <ul>
+                <li>Descontaminación química completa de las piezas.</li>
+                <li>Clasificación estricta entre material reciclable y desecho.</li>
+              </ul>
+            </details>
+          </article>
+
+          <article class="process-card">
+            <div class="process-step">Fase 03</div>
+            <h3>Sala de ensamblaje y empaquetado</h3>
+            <p>
+              Con todo el material aprovechable listo, se lleva a la sala de ensamblaje: allí se coloca cada componente en su sitio, se rellena con nuestra sustancia sana y se empaqueta para su distribución.
+            </p>
+            <details class="sub-accordion">
+              <summary>Subapartado 2.3 · Acabado final</summary>
+              <ul>
+                <li>Montaje completo del dispositivo con piezas verificadas.</li>
+                <li>Rellenado con la fórmula sana DOPE y sellado final.</li>
+              </ul>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- APARTADO 3: VENTA Y DISTRIBUCIÓN -->
+    <section id="venta" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Apartado 03</span>
+          <h2>Venta y distribución</h2>
+          <p>Tres tamaños para adaptarse a cada usuario, disponibles en canales físicos, farmacias y tienda online, junto a una campaña informativa en institutos.</p>
+        </div>
+
+        <div class="sales-layout">
+          <!-- Subapartado 3.2: Formatos y Precios -->
+          <div class="pricing-column">
+            <h3 class="subsection-title">Subapartado 3.1 · Formatos y precios iniciales</h3>
+            <div class="pricing-cards">
+              <article class="price-card">
+                <span class="size-label">Formato Pequeño</span>
+                <p class="price">5,00 €</p>
+                <p class="price-note">Opción de entrada económica para probar DOPE.</p>
+              </article>
+
+              <article class="price-card featured">
+                <span class="popular-badge">Equilibrado</span>
+                <span class="size-label">Formato Mediano</span>
+                <p class="price">7,99 €</p>
+                <p class="price-note">El formato estándar para uso habitual.</p>
+              </article>
+
+              <article class="price-card">
+                <span class="size-label">Tamaño Grande</span>
+                <p class="price">10,99 €</p>
+                <p class="price-note">Máxima duración al mejor precio por uso.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Subapartados 3.2 y 3.3: Canales y Campaña -->
+          <div class="channels-column">
+            <article class="info-card">
+              <span class="sub-badge">Subapartado 3.2</span>
+              <h3>Canales de venta</h3>
+              <p>Una vez empaquetados, distribuimos los dispositivos a través de tres vías principales:</p>
+              <ul class="detail-list">
+                <li><strong>Farmacias:</strong> punto de venta de confianza y cercanía.</li>
+                <li><strong>Tiendas físicas propias:</strong> atención directa al cliente.</li>
+                <li><strong>Tienda online:</strong> envío cómodo desde nuestra plataforma web.</li>
+              </ul>
+            </article>
+
+            <article class="info-card">
+              <span class="sub-badge">Subapartado 3.3</span>
+              <h3>Charlas y sorteos en institutos</h3>
+              <p>
+                Realizamos charlas por los centros educativos sobre el problema que conlleva fumar. Como alternativa sana dentro de la campaña, sorteamos alrededor de <strong>5 vapers</strong> (El formato pequeño) por cada instituto visitado.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APARTADO 4: COSTES Y PRODUCCIÓN -->
+    <section id="costes" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Apartado 04</span>
+          <h2>Costes mensuales y producción</h2>
+          <p>Estructura de gastos fijos mensuales frente a la capacidad de fabricación estimada.</p>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <span class="metric-label">Alquiler de instalaciones</span>
+            <strong class="metric-value">1.000 €/mes</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Trabajadores (1.200 € × 3)</span>
+            <strong class="metric-value">3.600 €/mes</strong>
+          </div>
+          <div class="metric-card">
+            <span class="metric-label">Transporte (alquiler)</span>
+            <strong class="metric-value">150 €/camión</strong>
+          </div>
+          <div class="metric-card highlight">
+            <span class="metric-label">Total de costes al mes</span>
+            <strong class="metric-value">4.750 €</strong>
+          </div>
+        </div>
+
+        <div class="production-banner">
+          <div>
+            <span class="sub-badge">Capacidad mensual</span>
+            <h3>Fabricamos un total de 1.500 vapers al mes</h3>
+            <p>Un volumen constante que permite abastecer farmacias, tiendas propias, pedidos online y campañas educativas.</p>
+          </div>
+          <div class="production-number" aria-label="1500 vapers al mes">
+            <span>1.500</span>
+            <small>unidades / mes</small>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-thanks">Gracias por escucharnos</p>
+        <p class="footer-meta">DOPE · «Fume y no se preocupe» · Clase 3ºD</p>
+      </div>
+      <a href="#inicio" class="back-to-top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
